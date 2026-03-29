@@ -1,0 +1,16 @@
+services:
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n_fix
+    ports:
+      - "5555:5678"
+    environment:
+      - N8N_PROXY_HOPS=1
+      - N8N_EDITOR_BASE_URL=https://unanimated-finn-sonless.ngrok-free.dev
+      - N8N_COMMUNITY_PACKAGES_ALLOW_TOOL_USAGE=true
+      - NODE_ENV=production
+      - TZ=Asia/Kolkata  #(Sets the system time for the n8n container).
+      - GENERIC_TIMEZONE=Asia/Kolkata # (Sets the default timezone for new workflows in n8n).
+    volumes:
+      - .:/home/node/.n8n
+    restart: always # Keep it running

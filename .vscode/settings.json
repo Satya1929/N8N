@@ -1,0 +1,4 @@
+{
+    "n8n.apiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyODY2ZTBlZS0wYjRiLTQ4ZTctOTU0OC1kMWFjOWI5MWFlNjgiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwianRpIjoiM2QwNzRiMTctYTliNS00M2IyLThkNmYtZDc0N2E5N2FlOTgzIiwiaWF0IjoxNzc0NzY4OTM0LCJleHAiOjE3NzczNDg4MDB9.aZ5DmVlhlXwda5HZk7OG16m5kivXCWM3w1_JjZQMoog",
+    "n8n.host": "http://localhost:5555/"
+}

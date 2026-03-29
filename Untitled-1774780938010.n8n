@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-03-29T11:04:01.307Z",
+  "createdAt": "2026-03-29T10:42:19.736Z",
+  "id": "gz6Sxk4KB3dD1pOm",
+  "name": "Untitled-1774780938010",
+  "description": null,
+  "active": false,
+  "isArchived": false,
+  "nodes": [],
+  "connections": {},
+  "settings": {
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "staticData": null,
+  "meta": null,
+  "pinData": null,
+  "versionId": "3da6f930-a05b-4a0c-8369-33b03a7e84eb",
+  "activeVersionId": null,
+  "versionCounter": 2,
+  "triggerCount": 0,
+  "shared": [
+    {
+      "updatedAt": "2026-03-29T10:42:19.801Z",
+      "createdAt": "2026-03-29T10:42:19.801Z",
+      "role": "workflow:owner",
+      "workflowId": "gz6Sxk4KB3dD1pOm",
+      "projectId": "r2xfSSDYUISMOrTt",
+      "project": {
+        "updatedAt": "2026-03-29T06:30:39.029Z",
+        "createdAt": "2026-03-29T06:26:26.247Z",
+        "id": "r2xfSSDYUISMOrTt",
+        "name": "Satyaprakash swain <spswain2003.org@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "creatorId": "2866e0ee-0b4b-48e7-9548-d1ac9b91ae68"
+      }
+    }
+  ],
+  "tags": [],
+  "activeVersion": null
+}
